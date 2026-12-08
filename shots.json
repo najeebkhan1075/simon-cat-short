@@ -1,0 +1,86 @@
+{
+ "duration_s": 61.676,
+ "flash": [
+  97,
+  101
+ ],
+ "fps": 30,
+ "note": "1 hook promoted cat medal deck rats, 2 Hong Kong dock smuggled aboard, 3 below deck rats beds, 4 captain cap mascot, 5 Yangtze sail, 6 shells wounded, 7 medics shrapnel, 8 luckily recovered unluckily trapped, 9 food short rats raid, 10 night watchman stores, 11 Mao rat attacks, 12 stalk catch Able Seacat, 13 wounded sailors rounds, 14 dark night escape golden, 15 famous fan mail Dickin Medal only cat smallest sailor golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 97
+  },
+  {
+   "id": 2,
+   "a": 97,
+   "b": 241
+  },
+  {
+   "id": 3,
+   "a": 241,
+   "b": 353
+  },
+  {
+   "id": 4,
+   "a": 353,
+   "b": 457
+  },
+  {
+   "id": 5,
+   "a": 457,
+   "b": 583
+  },
+  {
+   "id": 6,
+   "a": 583,
+   "b": 695
+  },
+  {
+   "id": 7,
+   "a": 695,
+   "b": 805
+  },
+  {
+   "id": 8,
+   "a": 805,
+   "b": 953
+  },
+  {
+   "id": 9,
+   "a": 953,
+   "b": 1055
+  },
+  {
+   "id": 10,
+   "a": 1055,
+   "b": 1165
+  },
+  {
+   "id": 11,
+   "a": 1165,
+   "b": 1281
+  },
+  {
+   "id": 12,
+   "a": 1281,
+   "b": 1383
+  },
+  {
+   "id": 13,
+   "a": 1383,
+   "b": 1478
+  },
+  {
+   "id": 14,
+   "a": 1478,
+   "b": 1580
+  },
+  {
+   "id": 15,
+   "a": 1580,
+   "b": 1850
+  }
+ ]
+}

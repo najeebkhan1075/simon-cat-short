@@ -1,0 +1,1042 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.078
+ },
+ {
+  "word": "wounded",
+  "start": 0.118,
+  "end": 0.43
+ },
+ {
+  "word": "ship's",
+  "start": 0.47,
+  "end": 0.743
+ },
+ {
+  "word": "cat",
+  "start": 0.783,
+  "end": 0.939
+ },
+ {
+  "word": "caught",
+  "start": 0.979,
+  "end": 1.252
+ },
+ {
+  "word": "so",
+  "start": 1.292,
+  "end": 1.409
+ },
+ {
+  "word": "many",
+  "start": 1.449,
+  "end": 1.644
+ },
+ {
+  "word": "rats,",
+  "start": 1.684,
+  "end": 1.918
+ },
+ {
+  "word": "the",
+  "start": 1.958,
+  "end": 2.114
+ },
+ {
+  "word": "Royal",
+  "start": 2.154,
+  "end": 2.388
+ },
+ {
+  "word": "Navy",
+  "start": 2.428,
+  "end": 2.622
+ },
+ {
+  "word": "promoted",
+  "start": 2.662,
+  "end": 3.013
+ },
+ {
+  "word": "him.",
+  "start": 3.053,
+  "end": 3.248
+ },
+ {
+  "word": "Simon",
+  "start": 3.248,
+  "end": 3.515
+ },
+ {
+  "word": "was",
+  "start": 3.555,
+  "end": 3.733
+ },
+ {
+  "word": "found",
+  "start": 3.773,
+  "end": 4.04
+ },
+ {
+  "word": "hungry",
+  "start": 4.08,
+  "end": 4.391
+ },
+ {
+  "word": "in",
+  "start": 4.431,
+  "end": 4.564
+ },
+ {
+  "word": "Hong",
+  "start": 4.604,
+  "end": 4.827
+ },
+ {
+  "word": "Kong",
+  "start": 4.867,
+  "end": 5.089
+ },
+ {
+  "word": "in",
+  "start": 5.129,
+  "end": 5.262
+ },
+ {
+  "word": "nineteen",
+  "start": 5.302,
+  "end": 5.703
+ },
+ {
+  "word": "forty-eight,",
+  "start": 5.743,
+  "end": 6.321
+ },
+ {
+  "word": "and",
+  "start": 6.361,
+  "end": 6.538
+ },
+ {
+  "word": "smuggled",
+  "start": 6.578,
+  "end": 6.979
+ },
+ {
+  "word": "aboard",
+  "start": 7.019,
+  "end": 7.33
+ },
+ {
+  "word": "HMS",
+  "start": 7.37,
+  "end": 7.548
+ },
+ {
+  "word": "Amethyst.",
+  "start": 7.588,
+  "end": 8.032
+ },
+ {
+  "word": "He",
+  "start": 8.032,
+  "end": 8.156
+ },
+ {
+  "word": "earned",
+  "start": 8.196,
+  "end": 8.484
+ },
+ {
+  "word": "his",
+  "start": 8.524,
+  "end": 8.689
+ },
+ {
+  "word": "keep",
+  "start": 8.729,
+  "end": 8.935
+ },
+ {
+  "word": "hunting",
+  "start": 8.975,
+  "end": 9.304
+ },
+ {
+  "word": "rats",
+  "start": 9.344,
+  "end": 9.55
+ },
+ {
+  "word": "below",
+  "start": 9.59,
+  "end": 9.837
+ },
+ {
+  "word": "deck,",
+  "start": 9.877,
+  "end": 10.124
+ },
+ {
+  "word": "leaving",
+  "start": 10.164,
+  "end": 10.494
+ },
+ {
+  "word": "presents",
+  "start": 10.534,
+  "end": 10.904
+ },
+ {
+  "word": "in",
+  "start": 10.944,
+  "end": 11.068
+ },
+ {
+  "word": "sailors'",
+  "start": 11.108,
+  "end": 11.479
+ },
+ {
+  "word": "beds.",
+  "start": 11.519,
+  "end": 11.766
+ },
+ {
+  "word": "He",
+  "start": 11.766,
+  "end": 11.882
+ },
+ {
+  "word": "also",
+  "start": 11.922,
+  "end": 12.116
+ },
+ {
+  "word": "slept",
+  "start": 12.156,
+  "end": 12.388
+ },
+ {
+  "word": "in",
+  "start": 12.428,
+  "end": 12.544
+ },
+ {
+  "word": "the",
+  "start": 12.584,
+  "end": 12.739
+ },
+ {
+  "word": "captain's",
+  "start": 12.779,
+  "end": 13.166
+ },
+ {
+  "word": "cap,",
+  "start": 13.206,
+  "end": 13.4
+ },
+ {
+  "word": "which",
+  "start": 13.44,
+  "end": 13.673
+ },
+ {
+  "word": "made",
+  "start": 13.713,
+  "end": 13.906
+ },
+ {
+  "word": "him",
+  "start": 13.946,
+  "end": 14.101
+ },
+ {
+  "word": "the",
+  "start": 14.141,
+  "end": 14.296
+ },
+ {
+  "word": "ship's",
+  "start": 14.336,
+  "end": 14.607
+ },
+ {
+  "word": "lucky",
+  "start": 14.647,
+  "end": 14.88
+ },
+ {
+  "word": "mascot.",
+  "start": 14.92,
+  "end": 15.23
+ },
+ {
+  "word": "In",
+  "start": 15.23,
+  "end": 15.36
+ },
+ {
+  "word": "April",
+  "start": 15.4,
+  "end": 15.66
+ },
+ {
+  "word": "nineteen",
+  "start": 15.7,
+  "end": 16.091
+ },
+ {
+  "word": "forty-nine,",
+  "start": 16.131,
+  "end": 16.652
+ },
+ {
+  "word": "Amethyst",
+  "start": 16.692,
+  "end": 17.083
+ },
+ {
+  "word": "sailed",
+  "start": 17.123,
+  "end": 17.427
+ },
+ {
+  "word": "up",
+  "start": 17.467,
+  "end": 17.597
+ },
+ {
+  "word": "China's",
+  "start": 17.637,
+  "end": 17.985
+ },
+ {
+  "word": "Yangtze",
+  "start": 18.025,
+  "end": 18.372
+ },
+ {
+  "word": "River",
+  "start": 18.412,
+  "end": 18.673
+ },
+ {
+  "word": "toward",
+  "start": 18.713,
+  "end": 19.017
+ },
+ {
+  "word": "Nanjing.",
+  "start": 19.057,
+  "end": 19.448
+ },
+ {
+  "word": "Then",
+  "start": 19.448,
+  "end": 19.68
+ },
+ {
+  "word": "artillery",
+  "start": 19.72,
+  "end": 20.184
+ },
+ {
+  "word": "shells",
+  "start": 20.224,
+  "end": 20.548
+ },
+ {
+  "word": "tore",
+  "start": 20.588,
+  "end": 20.82
+ },
+ {
+  "word": "into",
+  "start": 20.86,
+  "end": 21.092
+ },
+ {
+  "word": "the",
+  "start": 21.132,
+  "end": 21.318
+ },
+ {
+  "word": "ship,",
+  "start": 21.358,
+  "end": 21.636
+ },
+ {
+  "word": "and",
+  "start": 21.676,
+  "end": 21.861
+ },
+ {
+  "word": "Simon",
+  "start": 21.901,
+  "end": 22.18
+ },
+ {
+  "word": "was",
+  "start": 22.22,
+  "end": 22.405
+ },
+ {
+  "word": "badly",
+  "start": 22.445,
+  "end": 22.724
+ },
+ {
+  "word": "wounded.",
+  "start": 22.764,
+  "end": 23.181
+ },
+ {
+  "word": "Medics",
+  "start": 23.181,
+  "end": 23.477
+ },
+ {
+  "word": "removed",
+  "start": 23.517,
+  "end": 23.855
+ },
+ {
+  "word": "four",
+  "start": 23.895,
+  "end": 24.106
+ },
+ {
+  "word": "pieces",
+  "start": 24.146,
+  "end": 24.442
+ },
+ {
+  "word": "of",
+  "start": 24.482,
+  "end": 24.609
+ },
+ {
+  "word": "shrapnel,",
+  "start": 24.649,
+  "end": 25.072
+ },
+ {
+  "word": "but",
+  "start": 25.112,
+  "end": 25.281
+ },
+ {
+  "word": "nobody",
+  "start": 25.321,
+  "end": 25.617
+ },
+ {
+  "word": "expected",
+  "start": 25.657,
+  "end": 26.037
+ },
+ {
+  "word": "him",
+  "start": 26.077,
+  "end": 26.246
+ },
+ {
+  "word": "to",
+  "start": 26.286,
+  "end": 26.413
+ },
+ {
+  "word": "survive.",
+  "start": 26.453,
+  "end": 26.834
+ },
+ {
+  "word": "Luckily,",
+  "start": 26.834,
+  "end": 27.352
+ },
+ {
+  "word": "Simon",
+  "start": 27.392,
+  "end": 27.738
+ },
+ {
+  "word": "recovered.",
+  "start": 27.778,
+  "end": 28.411
+ },
+ {
+  "word": "Unluckily,",
+  "start": 28.411,
+  "end": 28.897
+ },
+ {
+  "word": "Amethyst",
+  "start": 28.937,
+  "end": 29.334
+ },
+ {
+  "word": "was",
+  "start": 29.374,
+  "end": 29.55
+ },
+ {
+  "word": "trapped",
+  "start": 29.59,
+  "end": 29.943
+ },
+ {
+  "word": "in",
+  "start": 29.983,
+  "end": 30.116
+ },
+ {
+  "word": "the",
+  "start": 30.156,
+  "end": 30.332
+ },
+ {
+  "word": "river",
+  "start": 30.372,
+  "end": 30.637
+ },
+ {
+  "word": "for",
+  "start": 30.677,
+  "end": 30.853
+ },
+ {
+  "word": "almost",
+  "start": 30.893,
+  "end": 31.202
+ },
+ {
+  "word": "ten",
+  "start": 31.242,
+  "end": 31.419
+ },
+ {
+  "word": "weeks.",
+  "start": 31.459,
+  "end": 31.768
+ },
+ {
+  "word": "Food",
+  "start": 31.768,
+  "end": 31.977
+ },
+ {
+  "word": "ran",
+  "start": 32.017,
+  "end": 32.184
+ },
+ {
+  "word": "critically",
+  "start": 32.224,
+  "end": 32.684
+ },
+ {
+  "word": "short,",
+  "start": 32.724,
+  "end": 33.016
+ },
+ {
+  "word": "and",
+  "start": 33.056,
+  "end": 33.223
+ },
+ {
+  "word": "fierce",
+  "start": 33.263,
+  "end": 33.556
+ },
+ {
+  "word": "rats",
+  "start": 33.596,
+  "end": 33.805
+ },
+ {
+  "word": "raided",
+  "start": 33.845,
+  "end": 34.138
+ },
+ {
+  "word": "what",
+  "start": 34.178,
+  "end": 34.387
+ },
+ {
+  "word": "little",
+  "start": 34.427,
+  "end": 34.719
+ },
+ {
+  "word": "remained.",
+  "start": 34.759,
+  "end": 35.178
+ },
+ {
+  "word": "So",
+  "start": 35.178,
+  "end": 35.301
+ },
+ {
+  "word": "Simon",
+  "start": 35.341,
+  "end": 35.588
+ },
+ {
+  "word": "went",
+  "start": 35.628,
+  "end": 35.835
+ },
+ {
+  "word": "back",
+  "start": 35.875,
+  "end": 36.081
+ },
+ {
+  "word": "to",
+  "start": 36.121,
+  "end": 36.244
+ },
+ {
+  "word": "work,",
+  "start": 36.284,
+  "end": 36.532
+ },
+ {
+  "word": "guarding",
+  "start": 36.572,
+  "end": 36.943
+ },
+ {
+  "word": "the",
+  "start": 36.983,
+  "end": 37.147
+ },
+ {
+  "word": "stores",
+  "start": 37.187,
+  "end": 37.476
+ },
+ {
+  "word": "like",
+  "start": 37.516,
+  "end": 37.722
+ },
+ {
+  "word": "a",
+  "start": 37.762,
+  "end": 37.844
+ },
+ {
+  "word": "tiny",
+  "start": 37.884,
+  "end": 38.091
+ },
+ {
+  "word": "night",
+  "start": 38.131,
+  "end": 38.378
+ },
+ {
+  "word": "watchman.",
+  "start": 38.418,
+  "end": 38.83
+ },
+ {
+  "word": "One",
+  "start": 38.83,
+  "end": 39.039
+ },
+ {
+  "word": "huge",
+  "start": 39.079,
+  "end": 39.341
+ },
+ {
+  "word": "rat,",
+  "start": 39.381,
+  "end": 39.643
+ },
+ {
+  "word": "nicknamed",
+  "start": 39.683,
+  "end": 40.207
+ },
+ {
+  "word": "Mao",
+  "start": 40.247,
+  "end": 40.456
+ },
+ {
+  "word": "Tse-tung,",
+  "start": 40.496,
+  "end": 41.02
+ },
+ {
+  "word": "kept",
+  "start": 41.06,
+  "end": 41.321
+ },
+ {
+  "word": "attacking",
+  "start": 41.361,
+  "end": 41.885
+ },
+ {
+  "word": "the",
+  "start": 41.925,
+  "end": 42.134
+ },
+ {
+  "word": "supplies.",
+  "start": 42.174,
+  "end": 42.698
+ },
+ {
+  "word": "Simon",
+  "start": 42.698,
+  "end": 42.946
+ },
+ {
+  "word": "stalked",
+  "start": 42.986,
+  "end": 43.316
+ },
+ {
+  "word": "it,",
+  "start": 43.356,
+  "end": 43.521
+ },
+ {
+  "word": "caught",
+  "start": 43.561,
+  "end": 43.85
+ },
+ {
+  "word": "it,",
+  "start": 43.89,
+  "end": 44.055
+ },
+ {
+  "word": "and",
+  "start": 44.095,
+  "end": 44.26
+ },
+ {
+  "word": "the",
+  "start": 44.3,
+  "end": 44.465
+ },
+ {
+  "word": "crew",
+  "start": 44.505,
+  "end": 44.711
+ },
+ {
+  "word": "promoted",
+  "start": 44.751,
+  "end": 45.123
+ },
+ {
+  "word": "him",
+  "start": 45.163,
+  "end": 45.328
+ },
+ {
+  "word": "to",
+  "start": 45.368,
+  "end": 45.491
+ },
+ {
+  "word": "Able",
+  "start": 45.531,
+  "end": 45.738
+ },
+ {
+  "word": "Seacat.",
+  "start": 45.778,
+  "end": 46.108
+ },
+ {
+  "word": "He",
+  "start": 46.108,
+  "end": 46.236
+ },
+ {
+  "word": "also",
+  "start": 46.276,
+  "end": 46.488
+ },
+ {
+  "word": "visited",
+  "start": 46.528,
+  "end": 46.869
+ },
+ {
+  "word": "wounded",
+  "start": 46.909,
+  "end": 47.249
+ },
+ {
+  "word": "sailors,",
+  "start": 47.289,
+  "end": 47.672
+ },
+ {
+  "word": "lifting",
+  "start": 47.712,
+  "end": 48.052
+ },
+ {
+  "word": "spirits",
+  "start": 48.092,
+  "end": 48.432
+ },
+ {
+  "word": "on",
+  "start": 48.472,
+  "end": 48.6
+ },
+ {
+  "word": "daily",
+  "start": 48.64,
+  "end": 48.895
+ },
+ {
+  "word": "rounds.",
+  "start": 48.935,
+  "end": 49.275
+ },
+ {
+  "word": "One",
+  "start": 49.275,
+  "end": 49.451
+ },
+ {
+  "word": "dark",
+  "start": 49.491,
+  "end": 49.71
+ },
+ {
+  "word": "night,",
+  "start": 49.75,
+  "end": 50.056
+ },
+ {
+  "word": "Amethyst",
+  "start": 50.096,
+  "end": 50.491
+ },
+ {
+  "word": "slipped",
+  "start": 50.531,
+  "end": 50.881
+ },
+ {
+  "word": "away",
+  "start": 50.921,
+  "end": 51.14
+ },
+ {
+  "word": "downriver",
+  "start": 51.18,
+  "end": 51.618
+ },
+ {
+  "word": "and",
+  "start": 51.658,
+  "end": 51.834
+ },
+ {
+  "word": "finally",
+  "start": 51.874,
+  "end": 52.224
+ },
+ {
+  "word": "escaped.",
+  "start": 52.264,
+  "end": 52.659
+ },
+ {
+  "word": "Simon",
+  "start": 52.659,
+  "end": 52.906
+ },
+ {
+  "word": "became",
+  "start": 52.946,
+  "end": 53.234
+ },
+ {
+  "word": "famous,",
+  "start": 53.274,
+  "end": 53.604
+ },
+ {
+  "word": "received",
+  "start": 53.644,
+  "end": 54.015
+ },
+ {
+  "word": "fan",
+  "start": 54.055,
+  "end": 54.22
+ },
+ {
+  "word": "mail,",
+  "start": 54.26,
+  "end": 54.508
+ },
+ {
+  "word": "and",
+  "start": 54.548,
+  "end": 54.713
+ },
+ {
+  "word": "was",
+  "start": 54.753,
+  "end": 54.917
+ },
+ {
+  "word": "awarded",
+  "start": 54.957,
+  "end": 55.287
+ },
+ {
+  "word": "the",
+  "start": 55.327,
+  "end": 55.492
+ },
+ {
+  "word": "Dickin",
+  "start": 55.532,
+  "end": 55.821
+ },
+ {
+  "word": "Medal.",
+  "start": 55.861,
+  "end": 56.149
+ },
+ {
+  "word": "He",
+  "start": 56.149,
+  "end": 56.279
+ },
+ {
+  "word": "is",
+  "start": 56.319,
+  "end": 56.449
+ },
+ {
+  "word": "still",
+  "start": 56.489,
+  "end": 56.748
+ },
+ {
+  "word": "the",
+  "start": 56.788,
+  "end": 56.961
+ },
+ {
+  "word": "only",
+  "start": 57.001,
+  "end": 57.217
+ },
+ {
+  "word": "cat",
+  "start": 57.257,
+  "end": 57.43
+ },
+ {
+  "word": "ever",
+  "start": 57.47,
+  "end": 57.686
+ },
+ {
+  "word": "to",
+  "start": 57.726,
+  "end": 57.856
+ },
+ {
+  "word": "receive",
+  "start": 57.896,
+  "end": 58.242
+ },
+ {
+  "word": "it.",
+  "start": 58.282,
+  "end": 58.455
+ },
+ {
+  "word": "The",
+  "start": 58.455,
+  "end": 58.623
+ },
+ {
+  "word": "Navy's",
+  "start": 58.663,
+  "end": 58.959
+ },
+ {
+  "word": "smallest",
+  "start": 58.999,
+  "end": 59.378
+ },
+ {
+  "word": "sailor",
+  "start": 59.418,
+  "end": 59.713
+ },
+ {
+  "word": "had",
+  "start": 59.753,
+  "end": 59.922
+ },
+ {
+  "word": "done",
+  "start": 59.962,
+  "end": 60.173
+ },
+ {
+  "word": "his",
+  "start": 60.213,
+  "end": 60.382
+ },
+ {
+  "word": "duty,",
+  "start": 60.422,
+  "end": 60.675
+ },
+ {
+  "word": "one",
+  "start": 60.715,
+  "end": 60.883
+ },
+ {
+  "word": "rat",
+  "start": 60.923,
+  "end": 61.092
+ },
+ {
+  "word": "at",
+  "start": 61.132,
+  "end": 61.259
+ },
+ {
+  "word": "a",
+  "start": 61.299,
+  "end": 61.383
+ },
+ {
+  "word": "time.",
+  "start": 61.423,
+  "end": 61.676
+ }
+]

@@ -1,0 +1,4 @@
+# Simon the Cat short
+Queue 4 #5 cartoon 3D short: Simon (1949) — Hong Kong dockyard kitten smuggled aboard HMS Amethyst, rat hunter, captain's-cap mascot, wounded by Yangtze shellfire, four shrapnel pieces removed, recovered while Amethyst was trapped almost ten weeks, guarded critically short stores, caught the huge rat Mao Tse-tung, promoted Able Seacat, morale rounds, night escape, fan mail, Dickin Medal, still the only cat to receive it.
+Composition SimonShort, 1850 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/simon-cat-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/simon-cat-short (no workflow files in repo push).
